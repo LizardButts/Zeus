@@ -2,7 +2,7 @@
     "menuTop":[
         {
             "name": "Home",
-            "link": "index.html"
+            "link": "/index.html"
         },
         {
             "name": "ServerPortal",
