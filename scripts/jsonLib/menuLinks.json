@@ -6,36 +6,36 @@
         },
         {
             "name": "ServerPortal",
-            "link": "serverPortal.html"
+            "link": "/serverPortal.html"
         },
         {
             "name": "TURION",
-            "link": "turion.html"
+            "link": "/turion.html"
         },
         {
             "name": "DOGS!",
-            "link": "dogVids.html"
+            "link": "/dogVids.html"
         },
         {
             "name": "Particle Sim",
             "link": [
                 {
                     "name": "...bugs...",
-                    "link": "particles.html"
+                    "link": "/particles.html"
                 },
                 {
                     "name": "Juice",
-                    "link": "liquids.html"
+                    "link": "/liquids.html"
                 }
             ]
         },
         {
             "name": "Engineering",
-            "link": "engineering.html"
+            "link": "/engineering.html"
         },
         {
             "name": "3js",
-            "link": "3js.html"
+            "link": "/3js.html"
         }
     ]
 }
