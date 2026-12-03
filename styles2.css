@@ -1,12 +1,12 @@
 header{
-  background-color: #d81111;
+  background-color: #dadada;
   text-align: center;
   margin: 0;
   padding: 0;
 }
 body {
-  background-color: rgb(216, 216, 216);
-  background-image: linear-gradient(0deg, #3a3a3a, #111);
+  background-color: rgb(255, 255, 255);
+  background-image: linear-gradient(0deg, #cfcfcf, #ffffff);
   margin: 0;
   padding: 0;
   min-height: 100vh;
@@ -17,7 +17,7 @@ title {
 }
 
 h1 {
-  color: rgb(255, 0, 0);
+  color: rgb(255, 238, 0);
   font-family: 'Times New Roman', Helvetica, sans-serif;
   font-size: 200%;
   margin-left: 1%;
